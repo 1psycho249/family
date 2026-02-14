@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Washing Powder</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .price {
+      font-size: 24px;
+      color: #16a34a;
+      margin: 10px 0;
+    }
+    button {
+      background: #f97316;
+      border: none;
+      padding: 12px 20px;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ea580c;
+    }
+    .order-form {
+      margin-top: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .order-form input, .order-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background: #020617;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+    @media(max-width: 768px) {
+      .product {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Family Washing Powder</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <section class="product">
+    <img src="https://via.placeholder.com/500x500?text=Family+Washing+Powder+1KG" alt="Family Washing Powder" />
+    <div>
+      <h2>Family Washing Powder</h2>
+      <p>Powerful cleaning washing powder for everyday clothes. Strong on stains, gentle on fabric, perfect for family use.</p>
+      <div class="price">₹55 (1 KG) | ₹28 (500 Gram)</div>
+      <button onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Buy Now</button>
+    </div>
+  </section>
+
+  <section id="order" class="order-form">
+    <h2>Place Your Order</h2>
+    <!--
+      IMPORTANT:
+      This form uses FormSubmit.co to send order details to your email.
+      Replace YOUR_EMAIL@gmail.com with your real email address.
+    -->
+    <form action="https://formsubmit.co/nikhilroh55@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Order - Family Washing Powder" />
+      <input type="hidden" name="_captcha" value="false" />
+
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <textarea name="address" placeholder="Delivery Address" required></textarea>
+      <select name="product" required>
+        <option value="">Select Pack Size</option>
+        <option value="1 KG - Rs 55">1 KG – ₹55</option>
+        <option value="500 Gram - Rs 28">500 Gram – ₹28</option>
+      </select>
+      <input type="number" name="quantity" placeholder="Number of Packs" min="1" required />
+
+      <button type="submit">Confirm Order</button>
+    </form>
+  </section>
+</div>
+
+<footer id="contact">
+  <p>© 2026 familywashingpowder.com | All Rights Reserved</p>
+  <p>Email: support@familywashingpowder.com</p>
+</footer>
+
+</body>
+</html>
